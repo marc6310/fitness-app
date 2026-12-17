@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — Fitness App</title>
+  <meta name="description" content="Politique de confidentialité de Fitness App (R-Eddy Up) : fonctionnement hors ligne et sauvegarde Google Drive facultative.">
+  <style>
+    :root { color-scheme: light dark; --accent: #e53935; --bg: #fafafa; --fg: #1a1a1a; --muted: #5f6368; --card: #ffffff; --border: #e3e3e3; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121212; --fg: #f1f1f1; --muted: #b0b0b0; --card: #1c1c1c; --border: #2c2c2c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 0 20px 64px; }
+    nav.top { max-width: 760px; margin: 0 auto; padding: 28px 20px 16px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; border-bottom: 2px solid var(--accent); margin-bottom: 28px; }
+    nav.top a { color: var(--fg); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    nav.top a.brand { margin-right: auto; font-size: 1.1rem; font-weight: 800; letter-spacing: .2px; }
+    nav.top a:hover { color: var(--accent); }
+    header { padding-bottom: 8px; margin-bottom: 20px; }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+    h2 { font-size: 1.22rem; margin: 32px 0 10px; }
+    p, li { font-size: 1rem; }
+    .meta { color: var(--muted); font-size: .92rem; margin: 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 18px 0; }
+    code { background: rgba(127,127,127,.14); padding: 1px 5px; border-radius: 5px; font-size: .92em; word-break: break-word; }
+    a { color: var(--accent); }
+    ul { padding-left: 22px; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: 14px; }
+    footer a { color: var(--muted); }
+    @media print { body { background: #fff; color: #000; } .card { border-color: #ccc; } nav.top { display: none; } }
+  </style>
+</head>
+<body>
+<nav class="top" aria-label="Navigation principale">
+  <a class="brand" href="index.html">Fitness App</a>
+  <a href="index.html">Accueil</a>
+  <a href="privacy.html">Confidentialité</a>
+  <a href="terms.html">Conditions d'utilisation</a>
+</nav>
+<main>
+  <header>
+    <h1>Politique de confidentialité de Fitness App</h1>
+    <p class="meta">Dernière mise à jour : 17 décembre 2026</p>
+  </header>
+
+  <div class="card">
+    <strong>En résumé :</strong> Fitness App fonctionne hors ligne. Aucune donnée n'est envoyée à
+    l'Éditeur, aucune publicité, aucun traceur. La sauvegarde Google Drive est facultative et
+    stocke tes données uniquement dans le dossier privé de l'application, sur <em>ton</em> compte
+    Google.
+  </div>
+
+  <h2>1. Responsable</h2>
+  <p>
+    Fitness App (application également désignée sous le nom R-Eddy Up) est une application de suivi
+    de musculation éditée par Marc Vallet
+    (<a href="mailto:marc6310@gmail.com">marc6310@gmail.com</a>), ci-après « l'Éditeur ». Elle
+    fonctionne hors-ligne : aucune donnée n'est envoyée à l'Éditeur et celui-ci n'exploite aucun
+    serveur.
+  </p>
+
+  <h2>2. Données stockées sur ton appareil</h2>
+  <p>
+    L'application enregistre localement, sur ton appareil uniquement, les données que tu saisis :
+    séances et exercices, historique d'entraînement, relevés de poids corporel, réglages (thème,
+    unité de poids, préférences d'alertes, dernière exportation) et éventuellement une séance en
+    cours. Ces données restent sur ton appareil tant que tu ne les supprimes pas (réinitialisation
+    de l'application ou désinstallation). Tu peux à tout moment les exporter dans un fichier JSON.
+  </p>
+
+  <h2>3. Sauvegarde Google Drive (facultative)</h2>
+  <p>
+    La sauvegarde en ligne est <strong>désactivée par défaut</strong> et nécessite ton accord
+    explicite.
+  </p>
+  <p>
+    Si tu choisis « Se connecter avec Google », l'application utilise ton compte Google pour
+    accéder <strong>uniquement</strong> au dossier de configuration privé qui lui est réservé dans
+    ton Google Drive (scope <code>https://www.googleapis.com/auth/drive.appdata</code>). Elle y lit
+    et écrit un unique fichier de sauvegarde (<code>reddyup-backup.json</code>) contenant les
+    données décrites à la section 2 (séances, historique, poids corporel, réglages). Ce fichier est
+    invisible dans l'interface classique de Google Drive et n'est accessible qu'à l'application.
+  </p>
+  <ul>
+    <li>
+      La sauvegarde est stockée dans <strong>ton</strong> Google Drive, sur ton compte Google ;
+      l'Éditeur n'y a pas accès et ne reçoit ni tes données de santé, ni tes données
+      d'entraînement, ni ton adresse e-mail.
+    </li>
+    <li>
+      L'adresse e-mail de ton compte Google est lue et conservée localement sur ton appareil
+      uniquement pour afficher le compte lié et gérer la déconnexion. Elle n'est pas transmise à
+      l'Éditeur.
+    </li>
+    <li>
+      Tu peux te déconnecter à tout moment depuis les Réglages : la sauvegarde Drive n'est alors
+      plus mise à jour. Pour supprimer définitivement la sauvegarde distante, révoque l'accès de
+      Fitness App depuis ton compte Google (rubrique « Applications tierces » / « Connexions à mon
+      compte ») ou supprime les données de l'application dans les paramètres Drive.
+    </li>
+    <li>
+      Les échanges avec Google Drive sont chiffrés en transit (HTTPS/TLS) et réalisés directement
+      entre ton appareil et les serveurs Google.
+    </li>
+  </ul>
+  <p>
+    L'utilisation par Fitness App des informations reçues des API Google respectera la Politique
+    relative aux données utilisateur des services API Google, y compris les exigences d'utilisation
+    limitée. Ces informations ne sont ni vendues, ni utilisées à des fins publicitaires, ni
+    transmises à des tiers autres que Google pour fournir la sauvegarde.
+  </p>
+
+  <h2>4. Finalités et base légale</h2>
+  <p>
+    Les données locales servent uniquement à faire fonctionner l'application (suivi de tes séances,
+    statistiques, progression). La sauvegarde Google Drive repose sur ton consentement, que tu peux
+    retirer à tout moment en te déconnectant ou en révoquant l'accès.
+  </p>
+
+  <h2>5. Partage et publicité</h2>
+  <p>
+    Aucune donnée n'est vendue, louée ou partagée avec des tiers. L'application ne contient ni
+    publicité, ni traceur publicitaire, ni outil d'analyse comportementale. Aucun transfert de
+    données n'est effectué vers l'Éditeur.
+  </p>
+
+  <h2>6. Conservation et suppression</h2>
+  <p>
+    Les données locales sont conservées jusqu'à leur suppression par tes soins : réinitialisation
+    depuis les Réglages, suppression des données de l'application dans Android ou désinstallation.
+    La sauvegarde Drive est conservée sur ton compte Google jusqu'à sa suppression ou la révocation
+    de l'accès de l'application. Tu peux aussi supprimer un relevé, une séance ou une entrée
+    d'historique individuellement dans l'application.
+  </p>
+
+  <h2>7. Sécurité</h2>
+  <p>
+    L'application n'utilise aucun serveur tiers. Les données locales bénéficient des protections de
+    ton appareil (verrouillage, chiffrement du stockage selon le système). La sauvegarde Drive est
+    protégée par les mesures de sécurité de ton compte Google.
+  </p>
+
+  <h2>8. Tes droits</h2>
+  <p>
+    Conformément au Règlement général sur la protection des données (RGPD), tu disposes d'un droit
+    d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de tes
+    données. Comme l'Éditeur ne conserve aucune donnée te concernant, ces droits s'exercent
+    directement depuis l'application (consultation, modification, export JSON, suppression,
+    déconnexion/révocation Google). Pour toute question, tu peux contacter l'Éditeur à
+    <a href="mailto:marc6310@gmail.com">marc6310@gmail.com</a>. Tu peux également introduire une
+    réclamation auprès de la CNIL (<a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).
+  </p>
+
+  <h2>9. Modifications</h2>
+  <p>
+    Toute évolution de cette politique sera publiée sur cette page avec une nouvelle date de mise à
+    jour.
+  </p>
+
+  <footer>
+    <span>© 2026 Fitness App (R-Eddy Up)</span>
+    <a href="index.html">Accueil</a>
+    <a href="terms.html">Conditions d'utilisation</a>
+  </footer>
+</main>
+</body>
+</html>
